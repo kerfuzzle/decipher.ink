@@ -2,7 +2,7 @@
 import WindowTitleBar from '@/components/WindowTitleBar.vue';
 import { SquareScript } from '@/glyphSets/squareScript';
 import { glyphSets } from '@/glyphSets/glyphSets';
-import domtoimage from 'dom-to-image';
+import domtoimage from 'dom-to-image-more';
 import { ref } from 'vue';
 import DownloadButton from '@/components/DownloadButton.vue';
 import PopoverAlert from '@/components/PopoverAlert.vue';
